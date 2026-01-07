@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.font-open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+.btn{
+    background-color: #FD6E0A;
+    color:white;
+    font-size: 20px;
+    border:none;
+    padding: 18.28px 35px 19.3px 36px;
+    border-radius:5px ;
+    align-items: center;
+    cursor: pointer;
+
+}
+.logo h2{
+    font-size: 45px;
+    
+}
+.color-orange{
+    color:#FD6E0A;
+    font-weight: 900;
+}
+header{
+    background-color: #FFF8F3;
+    padding-top:50px;
+}
+.banner .banner-content{
+    max-width:585px;
+    
+}
+nav{
+    width:71%;
+    max-width: 1140px;
+    /*border:1px solid rgb(6, 168, 250);*/
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+nav .menu{
+    display:flex;
+    list-style-type: none;
+    gap: 51px;
+    align-items: center;
+}
+nav a{
+    font-size: 20px;
+    color: #474747;
+    text-decoration: none;
+
+}
+.banner{
+    /*border: 1px solid red;*/
+    margin: 46px 38px 0 230px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.banner .banner-content h2{
+    font-size: 45;
+    color: #474747;
+    font-weight: 600px;
+    margin-bottom: 5px;
+
+}
+.banner .banner-content h1{
+    font-size: 85px;
+    color:#181818;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.banner .banner-content p{
+    font-size: 18px;
+    color:#757575;
+    line-height: 30px;
+    margin-bottom: 30px;
+
+}
+.banner .banner-image img{
+    width:584px;
+    height: 676px;
+}
+
+
+
